@@ -2,6 +2,8 @@
 
 **[下载完整可编辑 HTML](https://github.com/seemfhu/useme/raw/refs/heads/main/final/Result.html)**　[动作数据](final/Final.json)　[整合与审核](final/review.md)
 
+**[下载手部与剑尖双轨标注版](https://github.com/seemfhu/useme/raw/refs/heads/main/final/SwordPath.html)**　使用同一份调速动作，默认定位在第二段 G350。选择「标注选段」，紫色为剑尖，绿色为握点。手绘或拖点只改目标线。点「导出 HTML」保存全部选段，交回 Motion-Targets.html。手动导出的轨迹 JSON 只包含当前选段。
+
 下载后离线打开。点左下角「原片」，播放或拖动时间轴，左侧显示同步原片，右侧是可编辑的模型。原片以 30 fps 无声预览，动作以 60 fps 播放。用顶部「三段慢放」复看离肩斜劈、低位上挑、转身收斩。每段到落姿自动暂停，切换正面和俯视可核对方向。「八图审片」保留原片的八个参考姿势。选中三方块宽剑后点「轨迹」可查看剑尖。
 
 **当前版本**　从 [final/](final/) 继续改键。起手采用 1 号[带剑稿](results/01/Sword-01.json)，后段用 3 号[带剑稿](results/03/Sword-03.json) 补齐。保留已确认的 G148–168 左肩收剑。G168–190 双视角顺时针斜劈。G320–404 右手向下划并压低带到身前，G351 左右才上挑，G352 扬刃，俯视剑轴逆时针半圈，落在背身马步，右手向画左持剑。G450–504 右下斩带胸腔回正，G482 到达低位。下表保留初稿分工。
