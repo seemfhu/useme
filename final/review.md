@@ -1,5 +1,7 @@
 # 刻晴 · 重击连段合成审核
 
+**补充改键**　[完整 HTML](Result.html) 已同步。原片 S74 对应 G148（约 2.47 秒，1 号 L148），新增「低身突进」标记。原有裙摆和两侧衣尾共 3 条键保留，另外 36 条在当前姿势取样打键。合计 39 条通道均可在该帧编辑。G156–164 交接保持区与原版一致，已检查跳帧、改键、撤销及跨接点播放。
+
 本轮交付为可继续改键的审片版。源快照 [d085ed6](https://github.com/seemfhu/useme/tree/d085ed67d8b64185d9022c6b1f2422f18b251d4b/results)，成片数据 [Final.json](Final.json)。在仓库根执行 `python kit/pack.py final/Final.json Result.html` 可复现，保留原播放器和署名。全段 60 fps，0–580，约 9.67 秒，非循环。
 
 |段|action.json 的 Git 对象|review.md 的 Git 对象|

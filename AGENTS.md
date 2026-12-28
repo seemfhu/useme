@@ -1,5 +1,7 @@
 # 按编号制作动作
 
+**整合版已发布**　继续修改完整动作时，以 main 的 `final/Final.json` 和 `final/Result.html` 为基准。原片 S74 对应全局 G148、1 号 L148「低身突进」，全身 39 条通道已打键。`results/` 保留分段初稿，直接重拼会丢失总控修正。提交修改时请同步 JSON 和内嵌动作的 HTML。
+
 **本轮补充**　执行动作编辑前，先看 [UPDATE.md](UPDATE.md) 和本编号的两张参考图。已有进度请就地调整。姿势轮廓按图，动作时序按视频，段界和保持区仍按原任务。
 
 当用户指定 N 号子代理执行动作编辑时，把 N 补成两位 NN，读 tasks/NN.md、reference/poses.md、kit/FORMAT.md 和 kit/rig.json。使用 main 最新版本。仓库未挂载时，通过 GitHub 读取 seemfhu/useme，或下载 main 快照。无需用户另传素材。工具包网页中的招手动作仅是格式示例。
