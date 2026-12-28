@@ -1,11 +1,12 @@
-# 刻晴 · 重击连段分镜与交接
+# 刻晴 · 宽剑回旋斩
 
-> **当前整合版**　[下载可编辑 HTML](https://github.com/seemfhu/useme/raw/refs/heads/main/final/Result.html) · [动作数据](final/Final.json) · [审核记录](final/review.md)  
-> 打开 HTML，选「正面」，在帧号框输入 **148** 查看收剑搭肩。对照 **76** 的重劈和 **168** 的收剑定姿，角色身体左转，右肘在身前，右手将剑搭在右肩，左手藏在身体远侧。工坊只显示持剑姿势。
+**[下载完整可编辑 HTML](https://github.com/seemfhu/useme/raw/refs/heads/main/final/Result.html)**　[动作数据](final/Final.json)　[整合与审核](final/review.md)
 
-> **[下载接点 A 带剑参考](https://github.com/seemfhu/useme/raw/refs/heads/main/reference/Sword-01.html)** · [对应 JSON](reference/Sword-01.json)　使用三方块宽剑，打开停在 G148。参考副本覆盖 G0–190，保留全局帧号并调整右侧发束避让剑身。完整 580 帧仍用上方整合版。
+下载后离线打开。点「八图审片」选图，左边看原片匹配帧，右边看模型。菜单底部有离肩、蓄力、回旋和收斩的分段慢放。点「俯视」检查转身方向，选中三方块宽剑后点「轨迹」查看剑尖。
 
-> **继续编辑时以 [整合版](final/Final.json) 为准。** [八张关键姿势](UPDATE.md) 和分镜说明已按收剑修订。下表所列分段文件保留初稿，直接重拼会丢失接点 A 和其他整合修正。
+**本轮基准**　采用 1 号 [带剑稿](results/01/Sword-01.json) 的起手和收剑，G148–168 的右肘朝前、右手跨胸搭左肩已经确认，保持原样。从 G169 重做离肩路线，G191 起以 3 号 [带剑稿](results/03/Sword-03.json) 补齐，整合时重做逆时针旋身、贴地横斩和回稳。以 [final/](final/) 为继续修改的起点。旧的 reference/Sword-01 和下表的初稿仅供追溯。
+
+## 初始分工
 
 在新对话说「请查看绑定的 seemfhu/useme 仓库，你是 1 号子代理，请执行动作的编辑」。其余三次只换编号。所有人先读 [执行规则](AGENTS.md)，按自己的任务书实际摆姿、检查并回传。只打开自己的输出目录写入，四人可同时工作。
 

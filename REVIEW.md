@@ -1,5 +1,9 @@
 # 总控 · 四段交齐后执行
 
+**当前带剑版**　复审 [final/Result.html](final/Result.html) 与 [final/Final.json](final/Final.json)，细节见 [审核记录](final/review.md)。保留已确认的 G148–168 搭左肩。需要打包时在带剑 HTML 中导入 JSON 并导出，或用 kit.pack.embed 将 JSON 嵌入当前带剑模板。下方是初次合成的流程，默认空手模板会丢失剑和审片入口。
+
+## 原始四段汇总流程
+
 整合时按 [八姿更改说明](UPDATE.md) 对照 G40、76、168、230、308、450、504、554 和三个接点。记录通过或偏差，检查图 03、05 与实际接点之间是否出现多余的抬身或重新摆姿。
 
 以 main 中 results/01 至 04 的 action.json、review.md 为准。逐份运行 python motion.py 01 等，核对时长、动作内容和接点。运行 python motion.py all 生成 Draft.json、Draft.html、seams.tsv。工具只拼接草稿，各接点以上游末帧为准，列出下游首帧偏差。合并不会自动修复脚滑、旋转整圈或速度断层。
