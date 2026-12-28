@@ -1,0 +1,58 @@
+{
+  "format": "keqing.motion/1",
+  "name": "02 · 低冲与反扫",
+  "unit": "frame60",
+  "duration": 140,
+  "poster": 78,
+  "loop": false,
+  "curve": "smooth",
+  "events": [
+    {
+      "frame": 0,
+      "name": "接点 A · 低冲"
+    },
+    {
+      "frame": 28,
+      "name": "冲势末端"
+    },
+    {
+      "frame": 30,
+      "name": "反向横扫落点"
+    },
+    {
+      "frame": 60,
+      "name": "制动"
+    },
+    {
+      "frame": 92,
+      "name": "扫尾极限"
+    },
+    {
+      "frame": 94,
+      "name": "翻身后引"
+    },
+    {
+      "frame": 120,
+      "name": "低伏定型"
+    },
+    {
+      "frame": 140,
+      "name": "接点 B · 反拧"
+    }
+  ],
+  "root": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      140,
+      0,
+      0,
+      0
+    ]
+  ],
+  "bones": {}
+}

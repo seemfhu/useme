@@ -1,0 +1,62 @@
+{
+  "format": "keqing.motion/1",
+  "name": "04 · 末扫与回稳",
+  "unit": "frame60",
+  "duration": 130,
+  "poster": 54,
+  "loop": false,
+  "curve": "smooth",
+  "events": [
+    {
+      "frame": 0,
+      "name": "接点 C · 竖举"
+    },
+    {
+      "frame": 30,
+      "name": "收斩临界"
+    },
+    {
+      "frame": 32,
+      "name": "末扫落点"
+    },
+    {
+      "frame": 54,
+      "name": "余势"
+    },
+    {
+      "frame": 82,
+      "name": "低手末拍"
+    },
+    {
+      "frame": 84,
+      "name": "回到待机"
+    },
+    {
+      "frame": 106,
+      "name": "跟随结束"
+    },
+    {
+      "frame": 128,
+      "name": "末幅"
+    },
+    {
+      "frame": 130,
+      "name": "结束"
+    }
+  ],
+  "root": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      130,
+      0,
+      0,
+      0
+    ]
+  ],
+  "bones": {}
+}

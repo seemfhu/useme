@@ -1,0 +1,62 @@
+{
+  "format": "keqing.motion/1",
+  "name": "03 · 蓄力与再击",
+  "unit": "frame60",
+  "duration": 150,
+  "poster": 136,
+  "loop": false,
+  "curve": "smooth",
+  "events": [
+    {
+      "frame": 0,
+      "name": "接点 B · 反拧"
+    },
+    {
+      "frame": 30,
+      "name": "二次蓄满"
+    },
+    {
+      "frame": 50,
+      "name": "爆发前缘"
+    },
+    {
+      "frame": 52,
+      "name": "第二击爆发"
+    },
+    {
+      "frame": 68,
+      "name": "重击停顿"
+    },
+    {
+      "frame": 96,
+      "name": "爆光尾端"
+    },
+    {
+      "frame": 104,
+      "name": "上举显形"
+    },
+    {
+      "frame": 136,
+      "name": "弓步稳定"
+    },
+    {
+      "frame": 150,
+      "name": "接点 C · 竖举"
+    }
+  ],
+  "root": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      150,
+      0,
+      0,
+      0
+    ]
+  ],
+  "bones": {}
+}

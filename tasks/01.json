@@ -1,0 +1,70 @@
+{
+  "format": "keqing.motion/1",
+  "name": "01 · 起势与重劈",
+  "unit": "frame60",
+  "duration": 160,
+  "poster": 70,
+  "loop": false,
+  "curve": "smooth",
+  "events": [
+    {
+      "frame": 0,
+      "name": "待机"
+    },
+    {
+      "frame": 18,
+      "name": "最后站姿"
+    },
+    {
+      "frame": 20,
+      "name": "开步高举"
+    },
+    {
+      "frame": 60,
+      "name": "蓄满"
+    },
+    {
+      "frame": 68,
+      "name": "劈前极限"
+    },
+    {
+      "frame": 70,
+      "name": "第一击低落"
+    },
+    {
+      "frame": 86,
+      "name": "低位停顿"
+    },
+    {
+      "frame": 96,
+      "name": "震后缓冲"
+    },
+    {
+      "frame": 124,
+      "name": "撤手蓄回"
+    },
+    {
+      "frame": 136,
+      "name": "低冲显形"
+    },
+    {
+      "frame": 160,
+      "name": "接点 A · 低冲"
+    }
+  ],
+  "root": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      160,
+      0,
+      0,
+      0
+    ]
+  ],
+  "bones": {}
+}
