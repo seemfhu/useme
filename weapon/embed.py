@@ -10,7 +10,7 @@ def patch(html):
         a=html.index('>',a)+1
         b=html.index('</script>',a)
         return a,b,json.loads(html[a:b])
-    if 'Chainbound-v1' in html:raise ValueError('已包含缚金宽剑')
+    if 'Chainbound-v1' in html or 'ThreeBlock-v1' in html:raise ValueError('已包含三方块宽剑')
     orig=read('motion')[2]
     owner=read('rig-names')[2].index('BladeLocator')
     a,b,d=read('geometry')
@@ -26,7 +26,7 @@ def patch(html):
         # Weapon triangles use the UV channels for RG and the soft attribute for B + 2.
         data.extend(struct.pack('<18f',*p,*u,*v,*n,red,green,0,0,owner,2+blue))
     d['faces']=base64.b64encode(gzip.compress(data,9,mtime=0)).decode()
-    d['weapon']='Chainbound-v1'
+    d['weapon']='ThreeBlock-v1'
     html=html[:a]+json.dumps(d,separators=(',',':'))+html[b:]
     def replace(old,new):
         nonlocal html
@@ -43,11 +43,11 @@ def patch(html):
       depth[k]=d;k*=4;out[k]=255*faces[j+12]*light;out[k+1]=255*faces[j+13]*light;out[k+2]=255*(faces[j+17]-2)*light;out[k+3]=255;continue
      }
      const tx=Math.floor(tw*''')
-    replace("RightHand:'右手腕',RightLeg", "RightHand:'右手腕',BladeLocator:'缚金宽剑',RightLeg")
+    replace("RightHand:'右手腕',RightLeg", "RightHand:'右手腕',BladeLocator:'三方块宽剑',RightLeg")
     replace("d=n.endsWith('Foot')?", "d=n==='BladeLocator'?[0,0,-31.55]:n.endsWith('Foot')?")
     replace('Math.min(96,clip.duration)',"Math.min(n==='BladeLocator'?580:96,clip.duration)")
-    replace('无游戏物理、音效、武器或自动运镜。','选择「缚金宽剑」可调剑身，开启轨迹可查看剑头路径。无游戏物理、音效或自动运镜。')
-    replace('本次改动　将原第三人称','新增道具　缚金宽剑，按用户宽剑参考自制，固定在右手 BladeLocator。\n\n本次改动　将原第三人称')
+    replace('无游戏物理、音效、武器或自动运镜。','选择「三方块宽剑」可调剑身，开启轨迹可查看剑头路径。无游戏物理、音效或自动运镜。')
+    replace('本次改动　将原第三人称','新增道具　三方块宽剑，按用户宽剑参考自制，固定在右手 BladeLocator。\n\n本次改动　将原第三人称')
     if read('motion')[2]!=orig:raise ValueError('动作数据异常')
     return html
 if __name__=='__main__':
